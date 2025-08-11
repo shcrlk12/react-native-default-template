@@ -1,7 +1,7 @@
-import React, { useState } from "react";
-import { View, Text, StyleSheet, TouchableOpacity, Alert } from "react-native";
-import { Stack } from "expo-router";
 import Slider from "@react-native-community/slider";
+import { Link } from "expo-router";
+import React, { useState } from "react";
+import { Alert, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 export default function ControlScreen() {
   const [isShooting, setIsShooting] = useState(false);
@@ -63,6 +63,8 @@ export default function ControlScreen() {
           {isShooting ? "Stop Exposure" : "Start Exposure"}
         </Text>
       </TouchableOpacity>
+
+      <Link href="/levelTest">test button</Link>
     </View>
   );
 }

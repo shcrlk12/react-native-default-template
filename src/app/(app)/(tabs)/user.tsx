@@ -1,5 +1,5 @@
-import { View, Text, StyleSheet, TouchableOpacity, Alert } from "react-native";
-import { Link, Stack } from "expo-router";
+import { Link } from "expo-router";
+import { Alert, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 // 앱 버전은 package.json 파일에서 가져오는 것이 좋습니다.
 // 여기서는 예시로 '1.0.0'을 사용합니다.

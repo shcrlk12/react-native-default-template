@@ -1,0 +1,33 @@
+[
+    {
+"level" : 1,
+"quizType" : 1, //1: 한국어 인도네시아어로 맞추기 객관식, 2: 인도네시아어 한국어로 맞추기 객관식, 3: 한국어로만 나온 글에서 중간에 빈곳 한국어로 맞추기 객관식
+"question" : "나",
+"options" : ["Aku", "Kamu", "Kita"],
+"hint" : {
+    "behavior" : "remove",
+    "value" : 3
+},
+"asnwer" : 1
+},
+{
+"level" : 2,
+"quizType" : 2,
+"question" : "Aku",
+"options" : ["나", "너", "우리"],
+"hint" : {
+    "behavior" : "remove",
+    "value" : 3
+},
+"asnwer" : 1},
+{
+"level" : 1,
+"quizType" : 3,
+"question" : "나는 %% 밥을 먹었다.",
+"hint" : {
+    "behavior" : "show",
+    "value" : "Saya sudah makan %hari ini.%"
+},"options" : ["오늘", "울음", "연필"],
+"asnwer" : 1
+}
+]

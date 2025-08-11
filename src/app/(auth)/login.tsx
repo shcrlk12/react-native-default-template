@@ -2,12 +2,12 @@ import { Link } from "expo-router";
 
 import React, { useState } from "react";
 import {
-  View,
+  Image,
+  StyleSheet,
   Text,
   TextInput,
   TouchableOpacity,
-  StyleSheet,
-  Image,
+  View,
 } from "react-native";
 
 export default function Login() {
@@ -22,7 +22,7 @@ export default function Login() {
     <View style={styles.container}>
       {/* 로고 */}
       <Image
-        source={require("../../assets/images/favicon.png")}
+        source={require("../../../assets/images/favicon.png")}
         style={styles.logo}
       />
 

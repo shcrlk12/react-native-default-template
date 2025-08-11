@@ -1,19 +1,14 @@
+import { RootStackParamList } from "@/config/navigatorPram";
+import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { useNavigation } from "expo-router";
 import React, { useState } from "react";
 import {
-  View,
+  StyleSheet,
   Text,
   TextInput,
   TouchableOpacity,
-  StyleSheet,
+  View,
 } from "react-native";
-import { NativeStackNavigationProp } from "@react-navigation/native-stack";
-
-type RootStackParamList = {
-  login: undefined; // Login 화면은 파라미터 없음
-  signup: undefined; // Signup 화면도 파라미터 없음
-  dashboard: undefined; // Profile 화면은 userId라는 문자열 파라미터 필요
-};
 
 type ProfileScreenNavigationProp = NativeStackNavigationProp<
   RootStackParamList,
